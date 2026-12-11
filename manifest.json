@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "KhoaPeek AI",
+  "version": "2.2",
+  "description": "Khoanh vùng câu hỏi Alt+Q và hiện đáp án góc màn hình",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Mở KhoaPeek AI",
+    "default_popup": "sidepanel.html"
+  },
+  "commands": {
+    "capture-quiz": {
+      "suggested_key": {
+        "default": "Alt+Q"
+      },
+      "description": "Khoanh vùng câu hỏi và gửi AI"
+    },
+    "toggle-hud": {
+      "suggested_key": {
+        "default": "Alt+X"
+      },
+      "description": "Bật/Tắt khung đáp án ở góc màn hình"
+    }
+  }
+}

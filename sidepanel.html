@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>KhoaPeek AI</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      width: 330px;
+      margin: 0;
+      padding: 12px;
+      background: #0e1018;
+      color: #f4f4f5;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .logo-box {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #8b5cf6, #ec4899);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .switch-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: #a1a1aa;
+    }
+    input[type="checkbox"] {
+      accent-color: #8b5cf6;
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+    .box {
+      background: #161926;
+      border: 1px solid #262b3d;
+      border-radius: 10px;
+      padding: 9px;
+      margin-bottom: 9px;
+    }
+    .row { display: flex; gap: 6px; }
+    input[type="password"], select {
+      flex: 1;
+      background: #0c0e14;
+      border: 1px solid #2b3044;
+      color: #fff;
+      padding: 6px 8px;
+      border-radius: 7px;
+      font-size: 11.5px;
+      outline: none;
+    }
+    .label-mini {
+      font-size: 10.5px;
+      color: #9ca3af;
+      margin-bottom: 5px;
+      display: block;
+    }
+    .btn {
+      background: #252a3d;
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: #343b54; }
+    .ask-btn {
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 11px;
+      background: linear-gradient(135deg, #7c3aed, #6366f1);
+      color: #fff;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .mini-ans {
+      max-height: 120px;
+      overflow-y: auto;
+      font-size: 12px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      color: #e4e4e7;
+    }
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: #71717a;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">
+      <div class="logo-box">K</div>
+      <span>KhoaPeek AI</span>
+    </div>
+    <label class="switch-wrap">
+      <input type="checkbox" id="hudToggle" checked />
+      <span>Goc man hinh</span>
+    </label>
+  </div>
+
+  <div class="box">
+    <div class="row">
+      <input type="password" id="apiKey" placeholder="Dan Gemini API Key..." />
+      <button class="btn" id="saveKey">Luu</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <label class="label-mini" for="modelSelect">Chon model (Auto = het cai nay doi cai khac)</label>
+    <select id="modelSelect">
+      <option value="auto">Auto (Xoay vong tu dong)</option>
+      <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite</option>
+      <option value="gemini-3.6-flash">gemini-3.6-flash</option>
+      <option value="gemini-3.8-flash">gemini-3.8-flash</option>
+    </select>
+    <button class="ask-btn" id="askBtn">
+      <span>Chon vung cau hoi</span>
+      <span>Alt + Q</span>
+    </button>
+  </div>
+
+  <div class="box">
+    <div class="mini-ans" id="miniAns">Chua co cau tra loi nao.</div>
+  </div>
+
+  <div class="foot">
+    <span>Alt + Q: Can vung hoi</span>
+    <span>Alt + X: An/Hien goc</span>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

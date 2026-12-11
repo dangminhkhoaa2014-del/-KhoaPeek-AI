@@ -1,0 +1,45 @@
+#kp-crop-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483646 !important;
+  cursor: crosshair !important;
+  user-select: none !important;
+  background: rgba(0, 0, 0, 0.35) !important;
+}
+
+#kp-crop-box {
+  position: fixed !important;
+  border: 2px dashed #a855f7 !important;
+  background: rgba(168, 85, 247, 0.14) !important;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.45) !important;
+  pointer-events: none !important;
+  display: none;
+}
+
+#kp-crop-size {
+  position: fixed !important;
+  background: #7c3aed !important;
+  color: #fff !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  pointer-events: none !important;
+  display: none;
+  font-family: monospace !important;
+}
+
+#kp-crop-tip {
+  position: fixed !important;
+  top: 14px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  background: #141622 !important;
+  color: #f4f4f5 !important;
+  border: 1px solid #8b5cf6 !important;
+  padding: 7px 14px !important;
+  border-radius: 999px !important;
+  font-size: 12px !important;
+  font-family: system-ui, sans-serif !important;
+  pointer-events: none !important;
+}
